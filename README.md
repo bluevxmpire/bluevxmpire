@@ -11,8 +11,7 @@
 
    <img width="2048"  alt="[tumblr_430df7d7783b9bba9f1f7774f78c99fd_11121014_2048" src="https://github.com/user-attachments/assets/a99efa41-aa07-4b87-b7e7-dc3d97747d0d" /> 
      </p>
-     
-  <img height="160px" alt="[tumblr_430df7d7783b9bba9f1f7774f78c99fd_11121014_2048" src="https://github.com/user-attachments/assets/2aad9ecd-59cc-462b-b560-7293c2a6f9cc" /> 
+      
   <img height="160px" alt="tumblr_bdbfcf2cad853d409ee70ebfeb5c1c6d_a0d794ab_540" src="https://github.com/user-attachments/assets/b6c05995-2f93-4692-b306-05b46f7bb1ce" />
   <img height="160px" alt="[tumblr_430df7d7783b9bba9f1f7774f78c99fd_11121014_2048" src="https://github.com/user-attachments/assets/6e3eef84-cc25-4fad-b386-66ecd2c752ef" /> 
   <img height="160px" alt="[tumblr_430df7d7783b9bba9f1f7774f78c99fd_11121014_2048" src="https://github.com/user-attachments/assets/a94a25e7-5b28-4194-9d46-6dd1afdd2900" /> 
